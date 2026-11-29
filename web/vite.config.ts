@@ -3,7 +3,7 @@ import { defineConfig } from 'vite';
 import preact from '@preact/preset-vite';
 
 // base './' keeps every path relative, so the same build works at any address
-// (block-to-globe.github.io/guitar-trainer today, a neutral name later).
+// (bluff-workshop.github.io/guitar-trainer today, a neutral name later).
 const version = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, '');
 
 export default defineConfig({
